@@ -1,0 +1,6 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+hdbscan   # only for hdbscan.validity.validity_index (DBCV)
+pillow     # only for figure montages (optional)
